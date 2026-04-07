@@ -71,6 +71,15 @@ Real-time data flow using WebSockets with Spring Boot and React.
 
 ---
 
+## 🔄 Backend → Ehcache
+### Ehcache Integration (Spring Boot + Ehcache)
+Store cache in RAM of JVM
+
+🔗 https://bubble-capri-5ad.notion.site/Ehcache-33b92ffac3b7803e85bfd7b14d8a0b2c
+
+
+---
+
 ## 📌 Notes
 - Content is based on **personal research and real-world experience**
 - Topics prioritize **scalability**, **maintainability**, and **developer experience**
